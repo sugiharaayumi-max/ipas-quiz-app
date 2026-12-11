@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iPAS 刷題</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<!-- 故意不放 manifest：加到主畫面時 iOS 會記住當下的完整網址（含 # 後面的雲端硬碟連線設定） -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="iPAS 刷題">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="scroll">
+  <main id="app" aria-live="polite">
+    <p class="boot">載入中…</p>
+  </main>
+</div>
+<noscript><p class="boot">這個刷題 App 需要開啟 JavaScript。</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
